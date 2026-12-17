@@ -6,5 +6,5 @@ jobs:
    steps:
      - name: print the task
        run: |
-         echo "Hello world"
-         echo "this is githubactions class"
+         echo "Hello ${{vars.MY_NAME}}"
+         echo "this is ${{secrets.DOCKER_PASSWORD}}"
